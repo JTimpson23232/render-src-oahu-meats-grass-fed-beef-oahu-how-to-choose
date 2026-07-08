@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oahu-meats-grass-fed-beef-oahu-how-to-choose.onrender.com/sitemap.xml
